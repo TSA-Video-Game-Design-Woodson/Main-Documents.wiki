@@ -1,0 +1,1 @@
+In this game we will have a central hub and going off the central hub are individual games which represent the events. Each of these games will have their own mechanics and you need to beat all the mini games in order to win.
