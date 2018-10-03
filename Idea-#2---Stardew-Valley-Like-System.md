@@ -1,0 +1,1 @@
+In this type of game you start off by choosing an event on the menu screen. Everyday you progressively work on the event and eventually you go to the competition
