@@ -1,0 +1,1 @@
+Have a main area that branches off into different tsa related scenarios where you can make decisions. These different decisions impact how the game plays out. In each area you will have different minigames/tasks to accomplish and you get penalized for not finishing them.
